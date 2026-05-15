@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\BackHackaton\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20F9307B-2529-4F9A-AA70-468D4897E976}|src\\BackHackaton.API\\BackHackaton.API.csproj|c:\\users\\user\\desktop\\backhackaton\\src\\backhackaton.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20F9307B-2529-4F9A-AA70-468D4897E976}|src\\BackHackaton.API\\BackHackaton.API.csproj|solutionrelative:src\\backhackaton.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20F9307B-2529-4F9A-AA70-468D4897E976}|src\\BackHackaton.API\\BackHackaton.API.csproj|c:\\users\\user\\desktop\\backhackaton\\src\\backhackaton.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20F9307B-2529-4F9A-AA70-468D4897E976}|src\\BackHackaton.API\\BackHackaton.API.csproj|solutionrelative:src\\backhackaton.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20F9307B-2529-4F9A-AA70-468D4897E976}|src\\BackHackaton.API\\BackHackaton.API.csproj|c:\\users\\user\\desktop\\backhackaton\\src\\backhackaton.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20F9307B-2529-4F9A-AA70-468D4897E976}|src\\BackHackaton.API\\BackHackaton.API.csproj|solutionrelative:src\\backhackaton.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20F9307B-2529-4F9A-AA70-468D4897E976}|src\\BackHackaton.API\\BackHackaton.API.csproj|c:\\users\\user\\desktop\\backhackaton\\src\\backhackaton.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20F9307B-2529-4F9A-AA70-468D4897E976}|src\\BackHackaton.API\\BackHackaton.API.csproj|solutionrelative:src\\backhackaton.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42CF0187-DAB2-4F94-A748-D76C74B8FC06}|src\\BackHackaton.Infrastructure\\BackHackaton.Infrastructure.csproj|c:\\users\\user\\desktop\\backhackaton\\src\\backhackaton.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42CF0187-DAB2-4F94-A748-D76C74B8FC06}|src\\BackHackaton.Infrastructure\\BackHackaton.Infrastructure.csproj|solutionrelative:src\\backhackaton.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20F9307B-2529-4F9A-AA70-468D4897E976}|src\\BackHackaton.API\\BackHackaton.API.csproj|c:\\users\\user\\desktop\\backhackaton\\src\\backhackaton.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20F9307B-2529-4F9A-AA70-468D4897E976}|src\\BackHackaton.API\\BackHackaton.API.csproj|solutionrelative:src\\backhackaton.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42CF0187-DAB2-4F94-A748-D76C74B8FC06}|src\\BackHackaton.Infrastructure\\BackHackaton.Infrastructure.csproj|c:\\users\\user\\desktop\\backhackaton\\src\\backhackaton.infrastructure\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42CF0187-DAB2-4F94-A748-D76C74B8FC06}|src\\BackHackaton.Infrastructure\\BackHackaton.Infrastructure.csproj|solutionrelative:src\\backhackaton.infrastructure\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58F6D5-0215-4EC6-AC14-086083DC0F38}|src\\BackHackaton.Application\\BackHackaton.Application.csproj|c:\\users\\user\\desktop\\backhackaton\\src\\backhackaton.application\\common\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58F6D5-0215-4EC6-AC14-086083DC0F38}|src\\BackHackaton.Application\\BackHackaton.Application.csproj|solutionrelative:src\\backhackaton.application\\common\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58F6D5-0215-4EC6-AC14-086083DC0F38}|src\\BackHackaton.Application\\BackHackaton.Application.csproj|c:\\users\\user\\desktop\\backhackaton\\src\\backhackaton.application\\chat\\dtos\\chatdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58F6D5-0215-4EC6-AC14-086083DC0F38}|src\\BackHackaton.Application\\BackHackaton.Application.csproj|solutionrelative:src\\backhackaton.application\\chat\\dtos\\chatdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58F6D5-0215-4EC6-AC14-086083DC0F38}|src\\BackHackaton.Application\\BackHackaton.Application.csproj|c:\\users\\user\\desktop\\backhackaton\\src\\backhackaton.application\\users\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58F6D5-0215-4EC6-AC14-086083DC0F38}|src\\BackHackaton.Application\\BackHackaton.Application.csproj|solutionrelative:src\\backhackaton.application\\users\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\BackHackaton.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\BackHackaton.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-15T16:04:47.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\BackHackaton.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.API\\appsettings.Development.json",
+              "RelativeToolTip": "src\\BackHackaton.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-15T15:09:29.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\BackHackaton.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.API\\appsettings.json",
+              "RelativeToolTip": "src\\BackHackaton.API\\appsettings.json",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-15T15:09:08.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\BackHackaton.API\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.API\\Program.cs",
+              "RelativeToolTip": "src\\BackHackaton.API\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAowHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T15:09:04.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\BackHackaton.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\BackHackaton.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwCkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T15:14:07.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "src\\BackHackaton.API\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "src\\BackHackaton.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T15:10:16.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.Infrastructure\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "src\\BackHackaton.Infrastructure\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.Infrastructure\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "src\\BackHackaton.Infrastructure\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T15:08:36.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.Application\\Common\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "src\\BackHackaton.Application\\Common\\Models\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.Application\\Common\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "src\\BackHackaton.Application\\Common\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T15:04:34.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.Application\\Users\\DTOs\\UserDtos.cs",
+              "RelativeDocumentMoniker": "src\\BackHackaton.Application\\Users\\DTOs\\UserDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.Application\\Users\\DTOs\\UserDtos.cs",
+              "RelativeToolTip": "src\\BackHackaton.Application\\Users\\DTOs\\UserDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T15:04:26.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChatDtos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.Application\\Chat\\DTOs\\ChatDtos.cs",
+              "RelativeDocumentMoniker": "src\\BackHackaton.Application\\Chat\\DTOs\\ChatDtos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BackHackaton\\src\\BackHackaton.Application\\Chat\\DTOs\\ChatDtos.cs",
+              "RelativeToolTip": "src\\BackHackaton.Application\\Chat\\DTOs\\ChatDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T15:04:23.069Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+2026-05-15 20:05:13.670 +04:00 [INF] Starting BackHackaton API...
+2026-05-15 20:05:15.249 +04:00 [WRN] The WebRootPath was not found: C:\Users\User\Desktop\BackHackaton\src\BackHackaton.API\wwwroot. Static files may be unavailable.
+2026-05-15 20:05:15.341 +04:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5191: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-05-15 20:05:15.364 +04:00 [FTL] Application terminated unexpectedly
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5191: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.<Main>$(String[] args) in C:\Users\User\Desktop\BackHackaton\src\BackHackaton.API\Program.cs:line 112
+2026-05-15 20:06:52.558 +04:00 [INF] Starting BackHackaton API...
+2026-05-15 20:06:54.079 +04:00 [WRN] The WebRootPath was not found: C:\Users\User\Desktop\BackHackaton\src\BackHackaton.API\wwwroot. Static files may be unavailable.
+2026-05-15 20:06:54.141 +04:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5191: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-05-15 20:06:54.155 +04:00 [FTL] Application terminated unexpectedly
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5191: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.<Main>$(String[] args) in C:\Users\User\Desktop\BackHackaton\src\BackHackaton.API\Program.cs:line 112
+2026-05-15 20:09:17.450 +04:00 [INF] Starting BackHackaton API...
+2026-05-15 20:09:18.971 +04:00 [WRN] The WebRootPath was not found: C:\Users\User\Desktop\BackHackaton\src\BackHackaton.API\wwwroot. Static files may be unavailable.
+2026-05-15 20:09:19.063 +04:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5191: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-05-15 20:09:19.088 +04:00 [FTL] Application terminated unexpectedly
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5191: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.<Main>$(String[] args) in C:\Users\User\Desktop\BackHackaton\src\BackHackaton.API\Program.cs:line 112
+2026-05-15 20:11:40.396 +04:00 [INF] Starting BackHackaton API...
+2026-05-15 20:11:42.166 +04:00 [WRN] The WebRootPath was not found: C:\Users\User\Desktop\BackHackaton\src\BackHackaton.API\wwwroot. Static files may be unavailable.
+2026-05-15 20:11:52.060 +04:00 [INF] [b44048dd] GET /swagger started
+2026-05-15 20:11:52.189 +04:00 [WRN] [b44048dd] GET /swagger → 404 in 131ms
+2026-05-15 20:11:54.376 +04:00 [INF] [e4a1a629] GET /swagger started
+2026-05-15 20:11:54.380 +04:00 [WRN] [e4a1a629] GET /swagger → 404 in 4ms
+2026-05-15 20:11:55.302 +04:00 [INF] [525cb98d] GET /swagger started
+2026-05-15 20:11:55.326 +04:00 [WRN] [525cb98d] GET /swagger → 404 in 23ms
+2026-05-15 20:11:55.775 +04:00 [INF] [bad57e1d] GET /swagger started
+2026-05-15 20:11:55.780 +04:00 [WRN] [bad57e1d] GET /swagger → 404 in 4ms
+2026-05-15 20:11:56.090 +04:00 [INF] [2470dec6] GET /swagger started
+2026-05-15 20:11:56.104 +04:00 [WRN] [2470dec6] GET /swagger → 404 in 13ms
+2026-05-15 20:11:56.337 +04:00 [INF] [fa9deb07] GET /swagger started
+2026-05-15 20:11:56.368 +04:00 [WRN] [fa9deb07] GET /swagger → 404 in 29ms
+2026-05-15 20:11:56.563 +04:00 [INF] [76af713f] GET /swagger started
+2026-05-15 20:11:56.569 +04:00 [WRN] [76af713f] GET /swagger → 404 in 6ms
+2026-05-15 20:12:03.974 +04:00 [INF] [daedcf77] GET /swagger started
+2026-05-15 20:12:03.978 +04:00 [WRN] [daedcf77] GET /swagger → 404 in 3ms
+2026-05-15 20:12:04.543 +04:00 [INF] [c9c797f1] GET /swagger started
+2026-05-15 20:12:04.546 +04:00 [WRN] [c9c797f1] GET /swagger → 404 in 2ms
+2026-05-15 20:13:19.364 +04:00 [INF] Starting BackHackaton API...
+2026-05-15 20:13:20.898 +04:00 [WRN] The WebRootPath was not found: C:\Users\User\Desktop\BackHackaton\src\BackHackaton.API\wwwroot. Static files may be unavailable.
+2026-05-15 20:13:47.144 +04:00 [INF] [608451ea] GET /swagger started
+2026-05-15 20:13:47.185 +04:00 [WRN] [608451ea] GET /swagger → 404 in 46ms
+2026-05-15 20:13:47.945 +04:00 [INF] [5384cf48] GET /swagger started
+2026-05-15 20:13:47.979 +04:00 [WRN] [5384cf48] GET /swagger → 404 in 34ms
+2026-05-15 20:14:14.625 +04:00 [INF] [8f23a156] GET / started
+2026-05-15 20:14:14.628 +04:00 [INF] [8f23a156] GET / → 301 in 2ms
+2026-05-15 20:14:14.641 +04:00 [INF] [546bdab0] GET /index.html started
+2026-05-15 20:14:14.711 +04:00 [INF] [546bdab0] GET /index.html → 200 in 69ms
+2026-05-15 20:14:14.718 +04:00 [INF] [e9a00c8a] GET /swagger-ui.css started
+2026-05-15 20:14:14.724 +04:00 [INF] [feb55a19] GET /index.css started
+2026-05-15 20:14:14.727 +04:00 [INF] [a5f18e45] GET /swagger-ui-standalone-preset.js started
+2026-05-15 20:14:14.727 +04:00 [INF] [0163a0fa] GET /swagger-ui-bundle.js started
+2026-05-15 20:14:14.727 +04:00 [INF] [4a2b67ce] GET /index.js started
+2026-05-15 20:14:14.733 +04:00 [INF] [feb55a19] GET /index.css → 200 in 8ms
+2026-05-15 20:14:14.735 +04:00 [INF] [4a2b67ce] GET /index.js → 200 in 7ms
+2026-05-15 20:14:14.751 +04:00 [INF] [a5f18e45] GET /swagger-ui-standalone-preset.js → 200 in 23ms
+2026-05-15 20:14:14.751 +04:00 [INF] [e9a00c8a] GET /swagger-ui.css → 200 in 32ms
+2026-05-15 20:14:14.800 +04:00 [INF] [0163a0fa] GET /swagger-ui-bundle.js → 200 in 72ms
+2026-05-15 20:14:15.107 +04:00 [INF] [a9de8f68] GET /swagger/v1/swagger.json started
+2026-05-15 20:14:15.141 +04:00 [INF] [c7accfcb] GET /favicon-32x32.png started
+2026-05-15 20:14:15.144 +04:00 [INF] [c7accfcb] GET /favicon-32x32.png → 200 in 2ms
+2026-05-15 20:14:15.166 +04:00 [INF] [a9de8f68] GET /swagger/v1/swagger.json → 200 in 59ms
+2026-05-15 20:23:11.245 +04:00 [INF] Starting BackHackaton API...
+2026-05-15 20:23:14.239 +04:00 [WRN] The WebRootPath was not found: C:\Users\User\Desktop\BackHackaton\src\BackHackaton.API\wwwroot. Static files may be unavailable.
+2026-05-15 20:23:14.640 +04:00 [INF] [c95ef255] GET /index.html started
+2026-05-15 20:23:14.733 +04:00 [INF] [c95ef255] GET /index.html → 200 in 95ms
+2026-05-15 20:23:15.059 +04:00 [INF] [fb89d4f4] GET /index.js started
+2026-05-15 20:23:15.101 +04:00 [INF] [fb89d4f4] GET /index.js → 200 in 41ms
+2026-05-15 20:23:15.869 +04:00 [INF] [9af69729] GET /swagger/v1/swagger.json started
+2026-05-15 20:23:15.892 +04:00 [INF] [9af69729] GET /swagger/v1/swagger.json → 200 in 23ms
+2026-05-15 20:23:26.918 +04:00 [INF] [8087b68b] GET /index.html started
+2026-05-15 20:23:26.921 +04:00 [INF] [8087b68b] GET /index.html → 200 in 2ms
+2026-05-15 20:23:26.946 +04:00 [INF] [eefa70f7] GET /index.js started
+2026-05-15 20:23:26.956 +04:00 [INF] [eefa70f7] GET /index.js → 200 in 10ms
+2026-05-15 20:23:26.997 +04:00 [INF] [dee32817] GET /swagger/v1/swagger.json started
+2026-05-15 20:23:27.049 +04:00 [INF] [dee32817] GET /swagger/v1/swagger.json → 200 in 52ms
+2026-05-15 20:23:27.771 +04:00 [INF] [5a8383c2] GET /index.html started
+2026-05-15 20:23:27.774 +04:00 [INF] [5a8383c2] GET /index.html → 200 in 2ms
+2026-05-15 20:23:27.796 +04:00 [INF] [5dade2fb] GET /index.js started
+2026-05-15 20:23:27.799 +04:00 [INF] [5dade2fb] GET /index.js → 200 in 2ms
+2026-05-15 20:23:27.836 +04:00 [INF] [305191fb] GET /swagger/v1/swagger.json started
+2026-05-15 20:23:27.856 +04:00 [INF] [305191fb] GET /swagger/v1/swagger.json → 200 in 20ms
+2026-05-15 20:25:34.386 +04:00 [INF] [8e929b69] POST /api/Auth/register started
+2026-05-15 20:25:34.397 +04:00 [INF] [8e929b69] POST /api/Auth/register → 307 in 10ms
+2026-05-15 20:25:34.508 +04:00 [INF] [d420279b] OPTIONS /api/Auth/register started
+2026-05-15 20:25:34.514 +04:00 [INF] [d420279b] OPTIONS /api/Auth/register → 204 in 6ms
+2026-05-15 20:25:34.525 +04:00 [INF] [08a7861a] POST /api/Auth/register started
+2026-05-15 20:25:34.654 +04:00 [INF] Handling RegisterCommand: {"FirstName":"Emrah","LastName":"Akhmedzade","Email":"akhmedzadeamrah@gmail.com","Password":"Emrah123!","$type":"RegisterCommand"}
+2026-05-15 20:25:41.949 +04:00 [WRN] Slow request detected - RegisterCommand took 7286ms
+2026-05-15 20:25:41.997 +04:00 [INF] [08a7861a] POST /api/Auth/register → 201 in 7472ms
+2026-05-15 20:27:41.401 +04:00 [INF] [64ef16a2] POST /api/Auth/2fa/enable started
+2026-05-15 20:27:41.404 +04:00 [INF] [64ef16a2] POST /api/Auth/2fa/enable → 307 in 3ms
+2026-05-15 20:27:41.412 +04:00 [INF] [598c148a] OPTIONS /api/Auth/2fa/enable started
+2026-05-15 20:27:41.416 +04:00 [INF] [598c148a] OPTIONS /api/Auth/2fa/enable → 204 in 6ms
+2026-05-15 20:27:41.420 +04:00 [INF] [e44cefdb] POST /api/Auth/2fa/enable started
+2026-05-15 20:27:41.438 +04:00 [WRN] [e44cefdb] POST /api/Auth/2fa/enable → 401 in 18ms
+2026-05-15 20:48:17.720 +04:00 [INF] Starting BackHackaton API...
+2026-05-15 20:48:24.979 +04:00 [WRN] The WebRootPath was not found: C:\Users\User\Desktop\BackHackaton\src\BackHackaton.API\wwwroot. Static files may be unavailable.
+2026-05-15 20:49:10.428 +04:00 [INF] [5c7a663c] GET /index.html started
+2026-05-15 20:49:10.508 +04:00 [INF] [5c7a663c] GET /index.html → 200 in 82ms
+2026-05-15 20:49:10.602 +04:00 [INF] [835f617f] GET /index.js started
+2026-05-15 20:49:10.704 +04:00 [INF] [835f617f] GET /index.js → 200 in 102ms
+2026-05-15 20:49:10.844 +04:00 [INF] [4d5e7742] GET /swagger/v1/swagger.json started
+2026-05-15 20:49:10.885 +04:00 [INF] [4d5e7742] GET /swagger/v1/swagger.json → 200 in 41ms
+2026-05-15 20:50:08.136 +04:00 [INF] [5eabdd8e] POST /api/Auth/2fa/verify-setup started
+2026-05-15 20:50:08.207 +04:00 [INF] [5eabdd8e] POST /api/Auth/2fa/verify-setup → 307 in 71ms
+2026-05-15 20:50:08.279 +04:00 [INF] [721a8b73] OPTIONS /api/Auth/2fa/verify-setup started
+2026-05-15 20:50:08.283 +04:00 [INF] [721a8b73] OPTIONS /api/Auth/2fa/verify-setup → 204 in 4ms
+2026-05-15 20:50:08.291 +04:00 [INF] [a05bf7f5] POST /api/Auth/2fa/verify-setup started
+2026-05-15 20:50:08.342 +04:00 [WRN] [a05bf7f5] POST /api/Auth/2fa/verify-setup → 401 in 50ms
+2026-05-15 20:54:03.080 +04:00 [INF] [16a80b2b] POST /api/Auth/login started
+2026-05-15 20:54:03.081 +04:00 [INF] [16a80b2b] POST /api/Auth/login → 307 in 1ms
+2026-05-15 20:54:03.099 +04:00 [INF] [f6acc090] OPTIONS /api/Auth/login started
+2026-05-15 20:54:03.103 +04:00 [INF] [f6acc090] OPTIONS /api/Auth/login → 204 in 3ms
+2026-05-15 20:54:03.107 +04:00 [INF] [14a9f6b4] POST /api/Auth/login started
+2026-05-15 20:54:03.200 +04:00 [INF] Handling LoginCommand: {"Email":"akhmedzadeamrah@gmail.com","Password":"Emrah123!","TwoFactorCode":"null","IpAddress":"::1","UserAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36","$type":"LoginCommand"}
+2026-05-15 20:54:04.131 +04:00 [WRN] Slow request detected - LoginCommand took 920ms
+2026-05-15 20:54:04.154 +04:00 [INF] [14a9f6b4] POST /api/Auth/login → 200 in 1047ms
+2026-05-15 20:55:20.297 +04:00 [INF] [a91623a7] POST /api/Auth/2fa/enable started
+2026-05-15 20:55:20.331 +04:00 [INF] [a91623a7] POST /api/Auth/2fa/enable → 307 in 33ms
+2026-05-15 20:55:20.336 +04:00 [INF] [5310ead0] OPTIONS /api/Auth/2fa/enable started
+2026-05-15 20:55:20.338 +04:00 [INF] [5310ead0] OPTIONS /api/Auth/2fa/enable → 204 in 2ms
+2026-05-15 20:55:20.343 +04:00 [INF] [f73036b3] POST /api/Auth/2fa/enable started
+2026-05-15 20:55:20.348 +04:00 [WRN] [f73036b3] POST /api/Auth/2fa/enable → 401 in 4ms
+2026-05-15 20:57:01.981 +04:00 [INF] [4f054c0f] POST /api/Auth/2fa/verify-setup started
+2026-05-15 20:57:01.983 +04:00 [INF] [4f054c0f] POST /api/Auth/2fa/verify-setup → 307 in 2ms
+2026-05-15 20:57:01.988 +04:00 [INF] [a2698427] OPTIONS /api/Auth/2fa/verify-setup started
+2026-05-15 20:57:01.990 +04:00 [INF] [a2698427] OPTIONS /api/Auth/2fa/verify-setup → 204 in 1ms
+2026-05-15 20:57:01.994 +04:00 [INF] [e9325a2e] POST /api/Auth/2fa/verify-setup started
+2026-05-15 20:57:02.004 +04:00 [WRN] [e9325a2e] POST /api/Auth/2fa/verify-setup → 401 in 10ms
